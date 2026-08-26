@@ -1,1 +1,1 @@
-Welcome to the ImageToGPS wiki!
+[How It Works](https://github.com/pbalinov/ImageToGPS/wiki/How-It-Works)
